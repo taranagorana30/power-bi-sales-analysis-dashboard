@@ -116,6 +116,12 @@ power-bi-sales-analysis-dashboard/
 
 Data Analyst Portfolio Project
 
+## 📊 Power BI Sales Analysis Dashboard
+
+Sales Analysis Dashboard using Power BI, Excel, Power Query and DAX.
+
+🔗 [View Project on GitHub](https://github.com/taranagorana30/power-bi-sales-analysis-dashboard)
+
 ## 📝 Conclusion
 
 This project demonstrates practical skills in data analysis, Power BI dashboard development, data visualization, Power Query, and DAX. It is designed as a beginner-level business intelligence project.
